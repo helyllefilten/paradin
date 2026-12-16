@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support för På Radin</title>
+<meta name="description" content="Support och vanliga frågor för spelet På Radin. Kontakta oss på hardueparadin@gmail.com.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+  :root { --green:#879983; --cream:#f3d5a8; --ink:#1d1d1f; --muted:#5f665d; --bg:#fbf8f2; --card:#ffffff; --line:#e4ddd0; --accent:#4f6a4a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#f2efe8; --muted:#b4b9ae; --bg:#151714; --card:#1e211d; --line:#30352e; --accent:#b9cdb3; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1, h2 { font-family: "Bodoni Moda", Georgia, "Times New Roman", serif; font-weight:600; line-height:1.15; }
+  a { color: var(--accent); }
+
+  .hero { background: var(--green); }
+  .hero img { display:block; width:100%; max-width:1600px; height:auto; margin:0 auto; }
+
+  main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+  h1 { font-size: 2.1rem; margin: 0 0 10px; }
+  .lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 28px; }
+
+  .contact { background: var(--green); color: #14180f; border-radius: 16px; padding: 24px 26px; }
+  .contact h2 { margin: 0 0 6px; font-size: 1.4rem; }
+  .contact p { margin: 0 0 16px; }
+  .email { font-weight: 700; font-size: 1.15rem; overflow-wrap: anywhere; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin-top: 14px; }
+  .btns a, .btns button { font: 600 16px system-ui, -apple-system, "Segoe UI", sans-serif; min-height: 46px; padding: 0 20px;
+    border-radius: 10px; display:inline-flex; align-items:center; cursor:pointer; text-decoration:none; }
+  .btns a { background: var(--cream); color: #1d1d1f; border: 2px solid #1d1d1f; }
+  .btns button { background: transparent; color: #14180f; border: 2px solid #14180f; }
+  .btns a:focus-visible, .btns button:focus-visible { outline: 3px solid var(--cream); outline-offset: 2px; }
+
+  .tips { margin: 18px 0 0; padding-left: 1.2em; color: var(--muted); }
+  .tips li { margin: 4px 0; }
+
+  h2.section { font-size: 1.6rem; margin: 52px 0 16px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin: 10px 0; }
+  summary { cursor: pointer; padding: 16px 20px; font-weight: 600; list-style: none; display:flex; justify-content:space-between; gap:12px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--accent); }
+  details[open] summary::after { content: "–"; }
+  details p { margin: 0; padding: 0 20px 18px; }
+
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+  footer p { margin: 4px 0; }
+  @media (max-width: 560px) { h1 { font-size: 1.7rem; } main { padding-top: 28px; } }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <img src="supportbackground.jpg" alt="har du e På Radin" width="2000" height="857">
+</div>
+
+<main>
+  <h1>Support för På Radin</h1>
+  <p class="lead">Behöver du hjälp med spelet, har du hittat ett fel eller vill du ge feedback? Läs gärna de vanliga frågorna nedan, eller skicka ett mejl till oss.</p>
+
+  <section class="contact" aria-labelledby="kontakt">
+    <h2 id="kontakt">Kontakta oss</h2>
+    <p>Skicka ett mejl så svarar vi så snart vi kan.</p>
+    <div class="email">hardueparadin@gmail.com</div>
+    <div class="btns">
+      <a href="mailto:hardueparadin@gmail.com?subject=Support%20P%C3%A5%20Radin">Skicka e-post</a>
+      <button id="kopiera" type="button">Kopiera adressen</button>
+    </div>
+  </section>
+
+  <ul class="tips">
+    <li>Berätta vilken enhet och vilken version av iOS eller iPadOS du använder.</li>
+    <li>Beskriv vad som hände och vad du gjorde precis innan.</li>
+    <li>Bifoga gärna en skärmbild om något ser fel ut.</li>
+  </ul>
+
+  <h2 class="section" id="faq">Vanliga frågor</h2>
+
+  <details>
+    <summary>Multiplayer spelet kraschar eller kopplas ner</summary>
+    <p>Undvik att bläddra mellan olika appar då multiplayer spelet är skapat, eftersom online länken inte körs i bakgrunden.</p>
+  </details>
+
+  <details>
+    <summary>Hastigheten i Blitz eller Rabalder är för hög</summary>
+    <p>I inställningsmenyn kan du ställa in hastigheten för Blitz och Rabalder.</p>
+  </details>
+
+  <details>
+    <summary>Musiken stör spelandet eller röstchatten i multiplayer spel</summary>
+    <p>I inställningsmenyn kan du stänga av musiken och ändra volymen.</p>
+  </details>
+
+  <details>
+    <summary>Jag hittar inte svar på min fråga</summary>
+    <p>Skicka ett mejl till <a href="mailto:hardueparadin@gmail.com">hardueparadin@gmail.com</a> så hjälper vi dig.</p>
+  </details>
+
+  <footer>
+    <p><a href="../">Användarvillkor</a> · <a href="https://helyllefilten.github.io/paradin-privacy/">Integritetspolicy</a></p>
+    <p>Kontakt: hardueparadin@gmail.com</p>
+  </footer>
+</main>
+
+<script>
+  (function () {
+    var b = document.getElementById('kopiera');
+    b.addEventListener('click', function () {
+      if (!navigator.clipboard) { b.textContent = 'Markera adressen ovan'; return; }
+      navigator.clipboard.writeText('hardueparadin@gmail.com').then(function () {
+        b.textContent = 'Kopierad!';
+      }, function () {
+        b.textContent = 'Markera adressen ovan';
+      });
+      setTimeout(function () { b.textContent = 'Kopiera adressen'; }, 2500);
+    });
+  })();
+</script>
+</body>
+</html>
